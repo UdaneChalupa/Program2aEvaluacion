@@ -11,7 +11,8 @@ public class Excursion {
     private double duracion;
 
     public Excursion(String codigo, Destino destino, int numeroParticipantes,
-                     double distanciaRecorrida, double duracion) {
+            double distanciaRecorrida, double duracion) {
+
         this.codigo = codigo;
         this.destino = destino;
         this.numeroParticipantes = numeroParticipantes;
@@ -20,7 +21,8 @@ public class Excursion {
     }
 
     public Excursion(String codigo, String destino, int numeroParticipantes,
-                     double distanciaRecorrida, double duracion) {
+            double distanciaRecorrida, double duracion) {
+
         this.codigo = codigo;
         this.destino = convertirDestino(destino);
         this.numeroParticipantes = numeroParticipantes;
@@ -29,18 +31,23 @@ public class Excursion {
     }
 
     private Destino convertirDestino(String destino) {
+
         if (destino == null) {
             return Destino.INDEFINIDO;
         }
 
         switch (destino.trim().toUpperCase()) {
+
         case "MONTAÑA":
         case "MONTANA":
             return Destino.MONTANA;
+
         case "PLAYA":
             return Destino.PLAYA;
+
         case "CIUDAD":
             return Destino.CIUDAD;
+
         default:
             return Destino.INDEFINIDO;
         }
@@ -91,13 +98,20 @@ public class Excursion {
     }
 
     public double obtenerVelocidadMedia() {
+
         if (duracion == 0) {
             return 0;
         }
+
         return distanciaRecorrida / duracion;
     }
 
+    public double calcularPrecio() {
+        return numeroParticipantes * 50;
+    }
+
     public void mostrarDatos() {
+
         System.out.println("Código: " + codigo);
         System.out.println("Destino: " + destino);
         System.out.println("Participantes: " + numeroParticipantes);
@@ -106,21 +120,14 @@ public class Excursion {
         System.out.println("Velocidad media: " + obtenerVelocidadMedia() + " km/h");
         System.out.println("----------------------------------------");
     }
-    
-    public double calcularPrecio(){
-    	{
-    		int total=numeroParticipantes*50;
-    		return total;
-    		//return numeroParticipantes*50
-    	}
-		
-    	
-}
 
-	@Override
-	public String toString() {
-		return "Excursion [codigo=" + codigo + ", destino=" + destino + ", numeroParticipantes=" + numeroParticipantes
-				+ ", distanciaRecorrida=" + distanciaRecorrida + ", duracion=" + duracion + "]";
-	}
-	
+    @Override
+    public String toString() {
+
+        return "Excursion [codigo=" + codigo
+                + ", destino=" + destino
+                + ", numeroParticipantes=" + numeroParticipantes
+                + ", distanciaRecorrida=" + distanciaRecorrida
+                + ", duracion=" + duracion + "]";
+    }
 }
