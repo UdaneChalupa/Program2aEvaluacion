@@ -1,6 +1,6 @@
 package Videojuego;
 
 public enum Tipo {
-	FUEGO,
-	HIELO
+    FUEGO,
+    HIELO
 }
