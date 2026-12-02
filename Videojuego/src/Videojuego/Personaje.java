@@ -14,9 +14,7 @@ public class Personaje {
     }
 
     public void presentarse() {
-        System.out.println("Se llama " + nombre
-                + " es de nivel " + nivel
-                + " y tiene " + puntosVida + " vidas");
+        System.out.println("Se llama " + nombre + " es de nivel " + nivel + " y tiene " + puntosVida + " vidas");
     }
 
     public void play() {
