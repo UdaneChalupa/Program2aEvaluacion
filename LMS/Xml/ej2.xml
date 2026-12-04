@@ -1,0 +1,22 @@
+
+<jugadores>
+
+ <nombreEquipo>Real</nombreEquipo>
+
+ <jugador>
+
+ <nombre>Pepito</nombre>
+ <apellido>Grillo</apellido>
+ <calle>Errobi &gt; b</calle>
+ 
+ 
+ </jugador>
+
+ <jugador>
+
+ <nombre>Jon</nombre>
+  <apellido>Braum</apellido>
+ <calle>Errobi &gt; b</calle>
+ </jugador>
+
+</jugadores>
