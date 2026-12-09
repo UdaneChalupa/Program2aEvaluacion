@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 
-public class ej2 {
+public class ej1 {
 
     public static void main(String[] args) {
 
@@ -19,7 +19,7 @@ public class ej2 {
         }
 
         // Crear logger
-        Logger logger = Logger.getLogger(ej2.class.getName());
+        Logger logger = Logger.getLogger(ej1.class.getName());
 
         // Evitar duplicados con el logger raíz
         logger.setUseParentHandlers(false);

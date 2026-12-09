@@ -3,12 +3,12 @@ package base;
 
 import java.util.logging.*;
 
-public class Ej1 {
+public class Ej2 {
 
     public static void main(String[] args) {
 
         // Crear logger
-        Logger logger = Logger.getLogger(Ej1.class.getName());
+        Logger logger = Logger.getLogger(Ej2.class.getName());
 
         // Evitar duplicados con el logger raíz
         logger.setUseParentHandlers(false);
