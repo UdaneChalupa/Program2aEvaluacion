@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<biblioteca xmlns:xsi="http://w3.org"
+    xsi:noNamespaceSchemaLocation="biblioteca.xsd">
+
+    <libro isbn="978-84-376-0494-7" formato="Historia">
+        <titulo>Algo</titulo>
+        <autor>si</autor>
+        <anio>1234</anio>
+        <genero>Historia</genero>
+    </libro>
+
+    <libro isbn="978-84-676-0494-6" formato="Drama">
+        <titulo>Algo</titulo>
+        <autor>si</autor>
+        <anio>1234</anio>
+        <genero>Drama</genero>
+    </libro>
+
+    <libro isbn="768-94-096-0494-8" formato="Comedia">
+        <titulo>Algo</titulo>
+        <autor>si</autor>
+        <anio>2024</anio>
+        <genero>Comedia</genero>
+    </libro>
+
+</biblioteca>

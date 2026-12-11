@@ -137,7 +137,7 @@ public class Principal {
 				String nombre = teclado.nextLine();
 
 				System.out.println("Fecha nacimiento (AAAA-MM-DD): ");
-				LocalDate fecha = LocalDate.parse(teclado.nextLine());
+				LocalDate fecha = LocalDate.parse(teclado.nextLine());//parse es traducir tipo de dato
 
 				System.out.println("Ciclo (DAM/DAW): ");
 				Ciclo ciclo = Ciclo.valueOf(teclado.nextLine().toUpperCase());
@@ -241,8 +241,7 @@ public class Principal {
 				alumno.setNombre(nombre);
 				alumno.setFecha(fecha);
 
-				System.out.println("¿Es repetidor/a en "
-						+ alumno.getCiclo() + "? (s/n)");
+				System.out.println("¿Es repetidor/a en "+ alumno.getCiclo() + "? (s/n)");
 
 				String respuesta = teclado.nextLine();
 

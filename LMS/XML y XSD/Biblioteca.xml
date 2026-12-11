@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblioteca [
+    <!ELEMENT biblioteca (libro+)>
+    <!ELEMENT libro (titulo,autor,anio,genero)>
+    <!ATTLIST libro
+        isbn ID #REQUIRED
+        formato CDATA #IMPLIED>
+    <!ELEMENT titulo (#PCDATA)>
+    <!ELEMENT autor (#PCDATA)>
+    <!ELEMENT anio (#PCDATA)>
+    <!ELEMENT genero (#PCDATA)>
+]>
+
+<biblioteca>
+
+    <libro isbn="id1" formato="Historia">
+        <titulo>Algo</titulo>
+        <autor>si</autor>
+        <anio></anio>
+        <genero></genero>
+    </libro>
+
+    <libro isbn="id2" formato="Drama">
+        <titulo>Algo</titulo>
+        <autor>si</autor>
+        <anio></anio>
+        <genero></genero>
+    </libro>
+
+
+    <libro isbn="id3" formato="Comedia">
+        <titulo>Algo</titulo>
+        <autor>si</autor>
+        <anio></anio>
+        <genero></genero>
+    </libro>
+
+</biblioteca>

@@ -1,0 +1,16 @@
+   
+        <!ELEMENT ikastetxea (tutoreak,ikasleak)>
+
+        <!ELEMENT tutoreak (tutorea)>
+        <!ELEMENT tutorea (izena)>
+        <!ATTLIST tutorea kodea ID #REQUIRED>
+        <!ELEMENT izena1 (#PCDATA)>
+
+        <!ELEMENT ikasleak (ikaslea+)>
+        <!ATTLIST ikaslea id ID #REQUIRED tutorea IDREF #REQUIRED>
+        <!ELEMENT ikaslea (izena,adina,maila,telefonoa?)>
+        <!ELEMENT izena (#PCDATA)>
+        <!ELEMENT adina (#PCDATA)>
+        <!ELEMENT maila (#PCDATA)>
+        <!ELEMENT telefonoa (#PCDATA)>
+        <!ATTLIST ikaslea id ID #REQUIRED>

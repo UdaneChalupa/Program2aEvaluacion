@@ -1,0 +1,31 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="biblioteca">
+        <xs:complexType>
+            <xs:sequence>
+                <!--uno o mas libros-->
+                <xs:element name="libro" minOccurs="1" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="titulo" type="xs:string" />
+                            <xs:element name="autor" type="xs:string" />
+                            <xs:element name="anio" type="xs:gYear" />
+                        </xs:sequence>
+
+                        <!--atributos del libro-->
+                        <xs:attribute name="isbn" type="xs:ID" use="required" />
+                        <xs:attribute name="genero" use="optional">
+                            
+                            <xs:simpleType>
+                                <xs:restriction base="xs:string">
+                                    <xs:enumeration value="Historia" />
+                                    <xs:enumeration value="Drama" />
+                                    <xs:enumeration value="Comedia" />
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

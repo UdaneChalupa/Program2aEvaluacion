@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ikastetxea [
+    <!ELEMENT ikastetxea (tutoreak,ikasleak)>
+
+    <!ELEMENT tutoreak (tutorea)>
+    <!ELEMENT tutorea (izena)>
+    <!ATTLIST tutorea kodea ID #REQUIRED>
+    <!ELEMENT izena1 (#PCDATA)>
+
+    <!ELEMENT ikasleak (ikaslea+)>
+    <!ATTLIST ikaslea
+        id ID #REQUIRED
+        tutorea IDREF #REQUIRED>
+    <!ELEMENT ikaslea (izena,adina,maila,telefonoa?)>
+    <!ELEMENT izena (#PCDATA)>
+    <!ELEMENT adina (#PCDATA)>
+    <!ELEMENT maila (#PCDATA)>
+    <!ELEMENT telefonoa (#PCDATA)>
+    <!ATTLIST ikaslea id ID #REQUIRED>
+]>
+<ikastetxea>
+    <tutoreak>
+        <tutorea kodea="Jeffrey">
+            <izena>Jeffrey</izena>
+        </tutorea>
+    </tutoreak>
+    <ikasleak>
+        <ikaslea id="a1" tutorea="Jeffrey">
+            <izena>Hasan</izena>
+            <adina>2</adina>
+            <maila>1 HH</maila>
+            <telefonoa>67676767</telefonoa>
+        </ikaslea>
+
+        <ikaslea id="a2" tutorea="Jeffrey">
+            <izena>Sarhan</izena>
+            <adina>2</adina>
+            <maila>1 HH</maila>
+            <telefonoa>67676767</telefonoa>
+        </ikaslea>
+    </ikasleak>
+</ikastetxea>   

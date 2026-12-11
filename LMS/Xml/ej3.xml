@@ -2,24 +2,24 @@
 
 <bookstore>
 
- <book category="cooking">
- <title lang="en">Everyday Italian</title>
- <author>Giada De Laurentiis</author>
+    <book category="cooking">
+        <title lang="en">Everyday Italian</title>
+        <author>Giada De Laurentiis</author>
 
-<moreinfo>
- <year>2005</year>
- <price>30.00</price>
- </moreinfo>
- </book>
+        <moreinfo>
+            <year>2005</year>
+            <price>30.00</price>
+        </moreinfo>
+    </book>
 
- <book category="children">
- <title lang="en">Harry Potter</title>
- <author>J K. Rowling</author>
+    <book category="children">
+        <title lang="en">Harry Potter</title>
+        <author>J K. Rowling</author>
 
- <moreinfo>
- <year>2005</year>
- <price>29.99</price>
- </moreinfo>
- </book>
+        <moreinfo>
+            <year>2005</year>
+            <price>29.99</price>
+        </moreinfo>
+    </book>
 
 </bookstore>

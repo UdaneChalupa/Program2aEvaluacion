@@ -2,12 +2,12 @@
 <DatosAlumno>
 
     <alumno dni="12345689A">
-        
-            
-            <nombre>Mikel</nombre>
-            <apellido1>Martin</apellido1>
-            <apellido2>Garcia</apellido2>
-        
+
+
+        <nombre>Mikel</nombre>
+        <apellido1>Martin</apellido1>
+        <apellido2>Garcia</apellido2>
+
 
         <datosContacto>
             <telefono>666112233</telefono>
@@ -16,43 +16,43 @@
 
         <direccion>
 
-             <calle>
-            <nombre>San Juan</nombre>
-            <n>1</n>
-            <piso>2</piso>
-            <mano>A</mano>
-        </calle>
-        <C.P>48340</C.P>
-        <ciudad>Amorebieta-Etxano</ciudad>
+            <calle>
+                <nombre>San Juan</nombre>
+                <n>1</n>
+                <piso>2</piso>
+                <mano>A</mano>
+            </calle>
+            <C.P>48340</C.P>
+            <ciudad>Amorebieta-Etxano</ciudad>
         </direccion>
-       
+
 
     </alumno>
 
 
     <alumno dni="12356485">
-       
-           
-            <nombre>Saioa</nombre>
-            <apellido1>Agirre</apellido1>
-            <apellido2>Perez</apellido2>
-        
+
+
+        <nombre>Saioa</nombre>
+        <apellido1>Agirre</apellido1>
+        <apellido2>Perez</apellido2>
+
 
         <datosContacto>
             <telefono>652884475</telefono>
             <email>saioa@saioa.eus</email>
         </datosContacto>
 
-         <direccion>
+        <direccion>
 
-             <calle>
-            <nombre>America</nombre>
-            <n>5</n>
-            <piso>8</piso>
-            <mano>D</mano>
-        </calle>
-        <C.P>45521</C.P>
-        <ciudad>Igorre</ciudad>
+            <calle>
+                <nombre>America</nombre>
+                <n>5</n>
+                <piso>8</piso>
+                <mano>D</mano>
+            </calle>
+            <C.P>45521</C.P>
+            <ciudad>Igorre</ciudad>
         </direccion>
 
     </alumno>

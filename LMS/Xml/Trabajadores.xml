@@ -1,54 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <trabajadores>
 
-<trabajador>
-    <datosPersonales>
-        <nombre>jon</nombre>
-        <apellido>Braum</apellido>
-    </datosPersonales>
+    <trabajador>
+        <datosPersonales>
+            <nombre>jon</nombre>
+            <apellido>Braum</apellido>
+        </datosPersonales>
 
-    <datosLaborales>
-        
-        <nomina>
+        <datosLaborales>
 
-        <Importe>
-        <Importe>1000</Importe>
-        </Importe>
-        <nomina divisa="euro">1000</nomina>
-        </nomina>
-       
-    </datosLaborales>
+            <nomina>
 
-    <oficina>
-        <calle>Errobi &gt; b</calle>
-        <num>12</num>    
-    </oficina>
+                <Importe>
+                    <Importe>1000</Importe>
+                </Importe>
+                <nomina divisa="euro">1000</nomina>
+            </nomina>
 
-    
-     
-</trabajador>
-   
- <trabajador>
-<datosPersonales>
-        <nombre>Pepe</nombre>
-        <apellido>Grillo</apellido>
-    </datosPersonales>
+        </datosLaborales>
 
-    
-    <datosLaborales>
-        <Importe>
-        <Importe>1000</Importe>
-        </Importe>
-        <nomina divisa="dolares">100</nomina>
-        
-    </datosLaborales>
+        <oficina>
+            <calle>Errobi &gt; b</calle>
+            <num>12</num>
+        </oficina>
 
-    <oficina>
-        <calle>Errobi &gt; b</calle>
-        <num>12</num>
-        
-    </oficina>
- </trabajador>
+
+    </trabajador>
+
+    <trabajador>
+        <datosPersonales>
+            <nombre>Pepe</nombre>
+            <apellido>Grillo</apellido>
+        </datosPersonales>
+
+
+        <datosLaborales>
+            <Importe>
+                <Importe>1000</Importe>
+            </Importe>
+            <nomina divisa="dolares">100</nomina>
+
+        </datosLaborales>
+
+        <oficina>
+            <calle>Errobi &gt; b</calle>
+            <num>12</num>
+
+        </oficina>
+    </trabajador>
 
 
 </trabajadores>

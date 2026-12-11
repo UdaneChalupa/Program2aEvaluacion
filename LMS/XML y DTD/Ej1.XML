@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE alumnos [
+    <!ELEMENT alumnos (alumno+)>
+    <!ELEMENT alumno (nombre,curso)>
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT curso (#PCDATA)>
+]>
+
+<alumnos>
+    <alumno>
+        <nombre>Jon</nombre>
+        <curso>1ºDAM</curso>
+    </alumno>
+
+    <alumno>
+        <nombre>Sandra</nombre>
+        <curso>1ºDAM</curso>
+    </alumno>
+
+</alumnos>

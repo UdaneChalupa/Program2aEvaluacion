@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE alumnos [
+        <!ELEMENT alumnos (alumno+)>
+        <!ELEMENT alumno (nombre,edad,curso,telf?)>
+        <!ATTLIST alumno
+                id ID #REQUIRED
+                tipo CDATA #IMPLIED>
+        <!ELEMENT nombre (#PCDATA)>
+        <!ELEMENT edad (#PCDATA)>
+        <!ELEMENT curso (#PCDATA)>
+        <!ELEMENT telf (#PCDATA)>
+]>
+
+<alumnos>
+        <alumno id="a1">
+                <nombre>Jon</nombre>
+                <edad>20</edad>
+                <curso>1ºDAM</curso>
+                <telf>123456789</telf>
+        </alumno>
+
+        <alumno id="a2" tipo="normal">
+                <nombre>Sandra</nombre>
+                <edad>22</edad>
+                <curso>1ºDAM</curso>
+                <telf>987654321</telf>
+        </alumno>
+
+        <alumno id="a3" tipo="Especial">
+                <nombre>Pedro</nombre>
+                <edad>25</edad>
+                <curso>1ºDAM</curso>
+                <telf>555555555</telf>
+        </alumno>
+</alumnos>

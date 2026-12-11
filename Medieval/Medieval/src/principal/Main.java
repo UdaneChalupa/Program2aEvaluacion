@@ -26,7 +26,7 @@ public class Main {
 //		soldado.play();
 //		soldado.recibirDanio(0);
 //		
-//		Campesino campesino=new Campesino ("Ugaitz", 5, 55, "hoz", 20);
+//		Campesino campesino=new Campesino ("Udane", 5, 55, "hoz", 20);
 //		campesino.play();
 //		campesino.venderCosecha();
 	}
