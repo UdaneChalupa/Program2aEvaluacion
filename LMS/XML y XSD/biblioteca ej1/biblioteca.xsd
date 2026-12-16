@@ -8,7 +8,8 @@
                         <xs:sequence>
                             <xs:element name="titulo" type="xs:string" />
                             <xs:element name="autor" type="xs:string" />
-                            <xs:element name="anio" type="xs:gYear" />
+                            <xs:element name="anio" type="xs:string" />
+                                  <xs:element name="genero" type="xs:string" />
                         </xs:sequence>
 
                         <!--atributos del libro-->

@@ -1,0 +1,31 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<clinica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="Clinica.xsd">
+
+    <animal id="animal1" sexo="Macho">
+        <nombre>Max</nombre>
+        <especie>Perro</especie>
+        <raza>Labrador</raza>
+        <edad>5</edad>
+        <propietario>Juan</propietario>
+    </animal>
+
+    <animal id="animal2" sexo="Hembra">
+        <nombre>Luna</nombre>
+        <especie>Gato</especie>
+        <raza>Siames</raza>
+        <edad>3</edad>
+        <propietario>Maria</propietario>
+    </animal>
+
+    <animal id="animal3">
+        <nombre>Rocky</nombre>
+        <especie>Perro</especie>
+        <raza>Pastor aleman</raza>
+        <edad>7</edad>
+        <propietario>Pedro</propietario>
+    </animal>
+
+</clinica>

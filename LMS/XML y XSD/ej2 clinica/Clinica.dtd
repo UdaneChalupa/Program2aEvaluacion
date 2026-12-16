@@ -1,0 +1,13 @@
+<!ELEMENT clinica (animal+)>
+<!ELEMENT animal (nombre, especie, raza, edad, propietario)>
+
+<!ATTLIST animal
+    id ID #REQUIRED
+    sexo CDATA #IMPLIED
+>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT especie (#PCDATA)>
+<!ELEMENT raza (#PCDATA)>
+<!ELEMENT edad (#PCDATA)>
+<!ELEMENT propietario (#PCDATA)>

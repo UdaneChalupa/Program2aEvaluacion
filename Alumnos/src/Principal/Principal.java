@@ -282,12 +282,9 @@ public class Principal {
 
 				if (edadAlumno == edad) {
 
-					String repe = (alumno.isRepetidor())
-							? " es repetidor"
-									: " no es repetidor";
+					String repe = (alumno.isRepetidor())? " es repetidor": " no es repetidor";
 
-					System.out.println("El alumno "
-							+ alumno.getNombre() + repe);
+					System.out.println("El alumno "+ alumno.getNombre() + repe);
 
 					System.out.println("¿Quieres cambiar el repetidor? (s/n)");
 					String respuesta = teclado.nextLine();
