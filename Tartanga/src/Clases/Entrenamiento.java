@@ -4,7 +4,6 @@ import java.time.LocalDate;
 
 public class Entrenamiento {
  
-	
 	private LocalDate fecha;
 	private String nombreEj;
 	private int repeticiones;
@@ -32,7 +31,9 @@ public class Entrenamiento {
 		this.nombreEj = nombreEj;
 		this.repeticiones = repeticiones;
 	}
-	
-	
-	
+
+	@Override
+	public String toString() {
+		return "Fecha: " + fecha + " | Ejercicio: " + nombreEj + " | Repeticiones: " + repeticiones;
+	}
 }

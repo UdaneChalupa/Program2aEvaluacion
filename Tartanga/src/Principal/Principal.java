@@ -1,7 +1,6 @@
 package Principal;
 
 import java.time.LocalDate;
-import java.util.HashMap;
 import Clases.Cliente;
 
 public class Principal{
@@ -13,7 +12,12 @@ public class Principal{
 		cliente1.añadirEntrenamiento(LocalDate.parse("2005-09-02"), "burpies", 6);
 		cliente1.añadirEntrenamiento(LocalDate.parse("2005-09-04"), "jumps", 9);
 		
-	
+		System.out.println("CLIENTE POR DEFECTO ");
+		cliente1.visualizar();
+		
+		cliente1.sumarUnDiaEntrenamientos();
+		
+		System.out.println("\n CLIENTE TRAS SUMAR 1 DÍA ");
+		cliente1.visualizar();
 	}
-
 }
