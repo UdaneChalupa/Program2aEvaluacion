@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<inscripciones xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="inscripciones.xsd">
+
+    <inscripcion codigo="AW003">
+
+    <participante>hasan</participante>
+    <correo>fddtggddygd</correo>
+     <telefono>676767</telefono>
+     <categoria>adulto</categoria>   
+     <cuota>4</cuota>
+        
+    </inscripcion>
+
+    <inscripcion codigo="AW004">
+    <participante>Juan</participante>
+    <correo>tbgtfvbg</correo>
+     <telefono>78676</telefono>
+     <categoria>infantil</categoria>   
+     <cuota>0</cuota>
+        </inscripcion>
+
+    <inscripcion codigo="AW005">
+    <participante>pepito</participante>
+    <correo>lolololo@gmail.com</correo>
+     <telefono>787878787</telefono>
+     <telefono>9696969</telefono>
+     <categoria>juvenil</categoria>   
+     <cuota>2</cuota>
+        </inscripcion>
+    
+</inscripciones>
