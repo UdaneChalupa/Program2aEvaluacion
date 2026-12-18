@@ -36,4 +36,8 @@ public class Entrenamiento {
 	public String toString() {
 		return "Fecha: " + fecha + " | Ejercicio: " + nombreEj + " | Repeticiones: " + repeticiones;
 	}
+	public int getEntrenamiento() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
 }

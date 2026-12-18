@@ -19,5 +19,6 @@ public class Principal{
 		
 		System.out.println("\n CLIENTE TRAS SUMAR 1 DÍA ");
 		cliente1.visualizar();
+		
 	}
 }
